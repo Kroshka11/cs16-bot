@@ -1,0 +1,2 @@
+aiogram==3.13.1
+python-a2s==1.4.1
