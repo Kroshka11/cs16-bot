@@ -3,7 +3,7 @@ import a2s
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 
-TOKEN = "8827305745:AAFLEjmIHClVhyRV_BYQ_LOr084jU2OUMEk"
+TOKEN = "123"
 SERVER_IP = "46.174.50.120"
 SERVER_PORT = 27015
 
